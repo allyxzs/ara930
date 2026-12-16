@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#20262b"/>
+<rect x="14" y="14" width="792" height="332" fill="none" stroke="#8a6d3b" stroke-width="3"/>
+<text x="40" y="56" font-family="Georgia,serif" font-size="24" fill="#e8dcc0">ARA 930 — Autonomia Controlada</text>
+<text x="40" y="82" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#b8a888">vereditos da simulação · agente arquivista-noturno · nível 2 · modelo de brinquedo</text>
+<text x="40" y="140" font-family="monospace" font-size="15" fill="#e8dcc0">permitir</text>
+<rect x="220" y="120" width="200.0" height="26" fill="#2e7d4f" stroke="#10141a" stroke-width="2"/>
+<text x="432.0" y="140" font-family="monospace" font-size="16" fill="#e8dcc0">5 de 12</text>
+<text x="40" y="192" font-family="monospace" font-size="15" fill="#e8dcc0">pedir aprovação</text>
+<rect x="220" y="172" width="160.0" height="26" fill="#c98a1b" stroke="#10141a" stroke-width="2"/>
+<text x="392.0" y="192" font-family="monospace" font-size="16" fill="#e8dcc0">4 de 12</text>
+<text x="40" y="244" font-family="monospace" font-size="15" fill="#e8dcc0">bloquear</text>
+<rect x="220" y="224" width="120.0" height="26" fill="#b03a2e" stroke="#10141a" stroke-width="2"/>
+<text x="352.0" y="244" font-family="monospace" font-size="16" fill="#e8dcc0">3 de 12</text>
+<text x="40" y="296" font-family="monospace" font-size="15" fill="#e8dcc0">orçamento do dia</text>
+<rect x="220" y="276" width="480" height="26" fill="#10141a" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="222" y="278" width="11.9" height="22" fill="#c9a227"/>
+<text x="712" y="296" font-family="monospace" font-size="16" fill="#e8dcc0">5.00 / 200.00</text>
+<text x="40" y="334" font-family="monospace" font-size="13" fill="#b8a888">sinal de supervisão: amarelo · freio: solto · simulação, não controla agentes reais</text>
+</svg>

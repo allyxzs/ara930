@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="16" fill="#20262b"/>
+  <!-- janela da cabine -->
+  <rect x="22" y="22" width="104" height="86" rx="34" fill="#9db8c4" stroke="#39434c" stroke-width="7"/>
+  <polygon points="26,82 122,82 122,104 26,104" fill="#6d7a5a"/>
+  <line x1="48" y1="104" x2="68" y2="82" stroke="#d8d8d8" stroke-width="3"/>
+  <line x1="100" y1="104" x2="80" y2="82" stroke="#d8d8d8" stroke-width="3"/>
+  <!-- sinal de supervisão -->
+  <rect x="136" y="22" width="34" height="86" rx="10" fill="#10141a" stroke="#39434c" stroke-width="3"/>
+  <circle cx="153" cy="42" r="10" fill="#2c343b"/>
+  <circle cx="153" cy="66" r="10" fill="#e8a81c"/>
+  <circle cx="153" cy="90" r="10" fill="#2c343b"/>
+  <!-- alavanca de freio -->
+  <line x1="66" y1="168" x2="44" y2="122" stroke="#8a929a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="42" cy="116" r="15" fill="#b03a2e" stroke="#6e1f16" stroke-width="3"/>
+  <circle cx="66" cy="168" r="9" fill="#5e451f"/>
+  <!-- manômetro -->
+  <circle cx="128" cy="146" r="30" fill="#f4ead2" stroke="#8a6d3b" stroke-width="6"/>
+  <line x1="128" y1="146" x2="142" y2="130" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="128" cy="146" r="4" fill="#5e451f"/>
+  <text x="96" y="188" font-family="Georgia,serif" font-size="11" letter-spacing="2" fill="#b8a888" text-anchor="middle">ARA 930</text>
+</svg>

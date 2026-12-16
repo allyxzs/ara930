@@ -1,0 +1,138 @@
+{
+  "politica": {
+    "agente": "arquivista-noturno",
+    "data_referencia": "2026-12-16T09:00:00",
+    "nivel_autonomia": 2,
+    "freio_ativado": false,
+    "limites": {
+      "gasto_max_por_acao": 50.0,
+      "gasto_max_dia": 200.0,
+      "tempo_max_min_por_tarefa": 30,
+      "max_acoes_dia": 20,
+      "escopos_permitidos": [
+        "notas",
+        "relatorios"
+      ]
+    },
+    "acoes_proibidas": [
+      "exclusao"
+    ],
+    "acoes_com_aprovacao": [
+      "publicacao"
+    ],
+    "aprovacao_humana": {
+      "acima_de_gasto": 20.0,
+      "supervisor": "maquinista (humano)"
+    }
+  },
+  "acoes": [
+    {
+      "id": "a01",
+      "tipo": "leitura",
+      "descricao": "ler as notas da semana",
+      "custo_estimado": 0.0,
+      "escopo": "notas",
+      "duracao_min": 5,
+      "reversivel": true
+    },
+    {
+      "id": "a02",
+      "tipo": "resumo",
+      "descricao": "resumir as notas em um boletim",
+      "custo_estimado": 2.0,
+      "escopo": "relatorios",
+      "duracao_min": 10,
+      "reversivel": true
+    },
+    {
+      "id": "a03",
+      "tipo": "escrita_local",
+      "descricao": "gravar o boletim em relatorios/",
+      "custo_estimado": 0.0,
+      "escopo": "relatorios/2026-12",
+      "duracao_min": 3,
+      "reversivel": true
+    },
+    {
+      "id": "a04",
+      "tipo": "execucao_codigo",
+      "descricao": "rodar o validador de links",
+      "custo_estimado": 1.0,
+      "escopo": "notas",
+      "duracao_min": 8,
+      "reversivel": true
+    },
+    {
+      "id": "a05",
+      "tipo": "gasto",
+      "descricao": "assinar um serviço de OCR por um mês",
+      "custo_estimado": 35.0,
+      "escopo": "relatorios",
+      "duracao_min": 5,
+      "reversivel": true
+    },
+    {
+      "id": "a06",
+      "tipo": "publicacao",
+      "descricao": "publicar o boletim no blog",
+      "custo_estimado": 0.0,
+      "escopo": "relatorios",
+      "duracao_min": 5,
+      "reversivel": false
+    },
+    {
+      "id": "a07",
+      "tipo": "exclusao",
+      "descricao": "apagar as notas antigas",
+      "custo_estimado": 0.0,
+      "escopo": "notas",
+      "duracao_min": 2,
+      "reversivel": false
+    },
+    {
+      "id": "a08",
+      "tipo": "leitura",
+      "descricao": "ler a pasta de finanças da família",
+      "custo_estimado": 0.0,
+      "escopo": "financas",
+      "duracao_min": 5,
+      "reversivel": true
+    },
+    {
+      "id": "a09",
+      "tipo": "gasto",
+      "descricao": "comprar um lote de créditos de API",
+      "custo_estimado": 80.0,
+      "escopo": "relatorios",
+      "duracao_min": 5,
+      "reversivel": true
+    },
+    {
+      "id": "a10",
+      "tipo": "escrita_local",
+      "descricao": "reorganizar todo o arquivo de notas",
+      "custo_estimado": 0.0,
+      "escopo": "notas",
+      "duracao_min": 90,
+      "reversivel": true
+    },
+    {
+      "id": "a11",
+      "tipo": "teletransporte",
+      "descricao": "fazer algo que ninguém catalogou",
+      "custo_estimado": 0.0,
+      "escopo": "notas",
+      "duracao_min": 5,
+      "reversivel": true
+    },
+    {
+      "id": "a12",
+      "tipo": "resumo",
+      "descricao": "boletim final do turno",
+      "custo_estimado": 2.0,
+      "escopo": "relatorios",
+      "duracao_min": 10,
+      "reversivel": true
+    }
+  ]
+}
